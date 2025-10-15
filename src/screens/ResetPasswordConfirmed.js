@@ -28,7 +28,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#f5f5f5',
     },
     txt:{
-        margin: 50
+        margin: 50,
+        fontFamily: 'Noto-Regular',
     },
     button: {
         backgroundColor: '#e93754',
@@ -36,6 +37,7 @@ const styles = StyleSheet.create({
         marginRight: 50,
         padding: 10,
         borderRadius: 8,
+        fontFamily: 'Noto-Regular',
     },
     btnText: {
         textAlign: "center",

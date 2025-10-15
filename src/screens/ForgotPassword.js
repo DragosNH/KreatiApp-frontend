@@ -41,6 +41,7 @@ const styles = StyleSheet.create({
     },
     txt:{
         margin:10,
+        fontFamily: 'Noto-Regular',
     },
     input: {
         height: 40,
@@ -50,6 +51,7 @@ const styles = StyleSheet.create({
         borderRadius: 8,
         padding: 10,
         fontSize: 18,
+        fontFamily: 'DancingScript-Regular',
     },
     button: {
         backgroundColor: '#e93754',
@@ -60,6 +62,7 @@ const styles = StyleSheet.create({
     btnText: {
         textAlign: "center",
         fontSize: 18,
+        fontFamily: 'Noto-Regular',
     },
 })
 
