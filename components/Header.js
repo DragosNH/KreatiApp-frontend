@@ -14,6 +14,6 @@ export default function Header() {
 
 
 const styles = StyleSheet.create({
-  container: { width: '100%', alignItems: 'center', paddingVertical: 12, backgroundColor: '#e93754' },
+  container: { width: '100%', alignItems: 'left', padding: 15, paddingTop: 25, backgroundColor: '#e93754' },
   logo: { width: 200, height: 60, resizeMode: 'contain' },
 });

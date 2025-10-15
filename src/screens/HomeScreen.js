@@ -33,7 +33,7 @@ export default function HomeScreen({ navigation }) {
             <Text style={styles.btnText}>Sign Up</Text>
           </View>
         </TouchableOpacity>
-        <TouchableOpacity /* onPress={() => navigation.navigate('Login')} */ >
+        <TouchableOpacity onPress={() => navigation.navigate('ForgotPassword')}>
           <View style={styles.forgotPass}>
             <Text>Forgot your password? <Text style={styles.forgotPassTxt}>Press Here</Text></Text>
           </View>
