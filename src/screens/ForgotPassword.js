@@ -15,7 +15,7 @@ const ForgotPassword = ({ navigation }) => {
                     onChangeText={onChangeEmail}
                     placeholder={email}
                 />
-                <TouchableOpacity /*onPress={() => navigation.navigate('MainPage')}*/>
+                <TouchableOpacity onPress={() => navigation.navigate('RessetPasswordConfirmed')}>
                     <View style={styles.button}>
                         <Text style={styles.btnText}>Reset my password</Text>
                     </View>

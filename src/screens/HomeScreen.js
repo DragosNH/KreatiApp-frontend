@@ -35,7 +35,7 @@ export default function HomeScreen({ navigation }) {
         </TouchableOpacity>
         <TouchableOpacity onPress={() => navigation.navigate('ForgotPassword')}>
           <View style={styles.forgotPass}>
-            <Text>Forgot your password? <Text style={styles.forgotPassTxt}>Press Here</Text></Text>
+            <Text style={styles.forgotPassMainTxt}>Forgot your password? <Text style={styles.forgotPassTxt}>Press Here</Text></Text>
           </View>
         </TouchableOpacity>
       </View>
@@ -65,6 +65,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     padding: 10,
     fontSize: 18,
+    fontFamily: 'DancingScript-Regular',
   },
   button: {
     backgroundColor: '#e93754',
@@ -75,6 +76,7 @@ const styles = StyleSheet.create({
   btnText: {
     textAlign: "center",
     fontSize: 18,
+    fontFamily: 'Noto-Regular'
   },
   buttonSign: {
     borderWidth: 5,
@@ -87,7 +89,12 @@ const styles = StyleSheet.create({
     textAlign: "center",
     margin: 10,
   },
+  forgotPassMainTxt:{
+    fontFamily: 'DancingScript-Regular',
+    fontSize: 20,
+  },
   forgotPassTxt: {
     color: '#e93754',
+    fontFamily: 'DancingScript-Regular',
   },
 });
